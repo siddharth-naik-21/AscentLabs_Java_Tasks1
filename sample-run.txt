@@ -1,0 +1,28 @@
+ C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks>  & 'c:\Users\naiks\.vscode\extensions\redhat.java-1.59.0-win32-x64\jre\25.0.5.1-win32-x86_64\bin\java.exe' '-XX:+ShowCodeDetailsInExceptionMessages' '-cp' 'C:\Users\naiks\AppData\Roaming\Code\User\workspaceStorage\3b301054bbc17b42090cf6dc01c7a5bc\redhat.java\jdt_ws\Ascentlab_tasks_a06e0014\bin' 'AscentLabs_Java_Task1.taskone' 
+1. Start Game
+2. Exit
+1
+Start
+Enter a number between 1 to 100:
+80
+Your Guess is High
+Enter a number between 1 to 100:
+50
+Your Guess is low
+Enter a number between 1 to 100:
+70
+Your Guess is High
+Enter a number between 1 to 100:
+65
+Your Guess is low
+Enter a number between 1 to 100:
+68
+Your Guess is High
+Enter a number between 1 to 100:
+67
+Number is correct!
+Number of attempts: 6
+1. Start Game
+2. Exit
+2
+Exit
