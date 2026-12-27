@@ -1,0 +1,6 @@
+In task 1, I have built a number guessing game where I simply implemented the built in random number generation using java.util.Random. 
+It generates value randomly i assigned the range till 100 + 1 as it starts from 0. 
+It accepts the input from user and then guesses the number is correct or not and it displays whether the input number is higher or lower than random number generated.
+
+I didn't faced any hardships in the task one instead it helped me brush up the basic concepts of Java. The easiest task among all the tasks. 
+I thank Ascent Labs as they provide easier start for smooth progress.
